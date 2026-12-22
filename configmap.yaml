@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: java-app-config
+  namespace: java-lab
+data:
+  APP_ENV: lab
+  LOG_LEVEL: INFO
+  DB_HOST: "<db-host>"
+  DB_NAME: appdb
